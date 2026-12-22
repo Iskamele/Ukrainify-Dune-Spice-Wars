@@ -113,9 +113,11 @@
 
 ## Як долучитися
 
+Хочете долучитися до проєкту — пишіть нам: Telegram [t.me/VocalGames](https://t.me/VocalGames), пошта [vocalgames.contact@gmail.com](mailto:vocalgames.contact@gmail.com).
+
 Зауваження до перекладу — через Issues: назва рядка або скриншот і як має бути.
 
-Хочете перекладати чи редагувати — напишіть в Issues. Робочі файли перекладу не публікуються, доступ до них — за домовленістю. Надіслані правки входять до перекладу на умовах [LICENSE](LICENSE).
+Робочі файли перекладу не публікуються, доступ до них — за домовленістю. Надіслані правки входять до перекладу на умовах [LICENSE](LICENSE).
 
 З доступом до робочих файлів:
 
@@ -181,6 +183,10 @@ The language list is compiled into the game code (`hlboot.dat`); a new entry wou
 - **What a build contains.** The translation, the 8 game fonts with the added letters, and the English of the translated lines (the reference without which the game drops a translation). The fonts are distributed under the SIL Open Font License 1.1 ([licenses/OFL.txt](licenses/OFL.txt)); the English text belongs to the game's owners. The repository itself holds the tools only, which make the same build from your own copy.
 
 Terminology follows the Ukrainian translation of Frank Herbert's *Dune*.
+
+## Getting involved
+
+Want to help? Contact us: Telegram [t.me/VocalGames](https://t.me/VocalGames), email [vocalgames.contact@gmail.com](mailto:vocalgames.contact@gmail.com).
 
 ## Licences
 
